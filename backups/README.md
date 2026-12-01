@@ -2,6 +2,8 @@
 
 # Work Graph backups
 
+> Retirement requested: see [the teardown runbook](../docs/runbooks/retire-work-graph.md). Runtime provisioning and automated backups are disabled by the retirement change; historical setup instructions follow. Live removal still requires the teardown steps.
+
 ADR 21. Three layers protect the Work Graph database:
 
 1. Neon's restore history (6 hours on the Free plan) undoes recent mistakes.

@@ -1,5 +1,7 @@
 # Work Graph infrastructure
 
+> Retirement requested: see [the teardown runbook](../../docs/runbooks/retire-work-graph.md). Runtime provisioning and automated backups are disabled by the retirement change; historical setup instructions follow. Live removal still requires the teardown steps.
+
 Adapted from Robbie-Palmer/hq (`infra/work-graph`) at `6c08a3b`, AGPL-3.0.
 
 This Terraform root provisions the production Work Graph service:
