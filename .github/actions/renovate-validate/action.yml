@@ -7,5 +7,5 @@ runs:
     - name: Validate Renovate config
       shell: bash
       env:
-        RENOVATE_IMAGE: renovate/renovate:44.229.0@sha256:3cbb11917cc72ad4caf0ad96ade546447656310f2057e33e24a4398779d9330c
+        RENOVATE_IMAGE: renovate/renovate:44.264.1@sha256:35777dd4aa87beee05ba64c7728a2c5e3c70687fdb654909710bac93c697efd1
       run: ${{ github.action_path }}/renovate-validate.sh
